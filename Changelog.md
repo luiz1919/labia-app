@@ -12,6 +12,11 @@ Unreleased by hand when you want them clearer.
 
 _Nothing yet._
 
+## [v0.15.0] - 2026-12-09
+
+- Add refresh new version
+- Actualizar button when a newer version is published (firebase-app-kit v0.23.0)
+
 ## [v0.14.2] - 2026-12-03
 
 - Upgrade kit
@@ -187,6 +192,7 @@ _Nothing yet._
 - Login, "Acerca de" (About) and the sync status come from firebase-app-kit's shared UI.
 - Installable PWA that opens offline.
 
+[v0.15.0]: https://github.com/luiz1919/labia-app/compare/v0.14.2...v0.15.0
 [v0.14.2]: https://github.com/luiz1919/labia-app/compare/v0.14.1...v0.14.2
 [v0.14.1]: https://github.com/luiz1919/labia-app/compare/v0.14.0...v0.14.1
 [v0.14.0]: https://github.com/luiz1919/labia-app/compare/v0.13.0...v0.14.0
