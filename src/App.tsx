@@ -3,7 +3,7 @@ import { signOut } from 'firebase/auth'
 import type { User } from 'firebase/auth'
 import { ArrowLeft, Settings } from 'lucide-react'
 import { useAuthUser, useFeedbackAdmin } from 'firebase-app-kit/react'
-import { AboutPage, EnvBanner, FeedbackButton, SyncStatus } from 'firebase-app-kit/ui'
+import { AboutPage, EnvBanner, FeedbackButton, SyncStatus, UpdateButton } from 'firebase-app-kit/ui'
 import { ABOUT } from './about'
 import { BUILD_INFO } from './buildInfo'
 import BottomNav from './components/BottomNav'
@@ -92,6 +92,7 @@ function Home({ user, loggingOut, logoutError, onLogout }: { user: User; logging
         <div className="header-brand"><a className="brand" href="#/" aria-label="Labia, inicio"><img src="/icons/labia.svg" width="36" height="36" alt="" /><span>Labia</span></a></div>
         <div className="account-actions">
           <span className="account-email" title={user.email ?? ''}>{user.email}</span>
+          <UpdateButton build={BUILD_INFO} />
           <FeedbackButton db={db} user={user} appName="Labia" build={BUILD_INFO} githubRepo="luiz1919/labia-app" environment={environment} />
           <SyncStatus state={settings.syncState} error={settings.error} details={SYNC_DETAILS} />
           <a className="icon-button" href="#/ajustes" aria-label="Ajustes" title="Ajustes" aria-current={screen === 'ajustes' || screen === 'acerca' ? 'page' : undefined}><Settings size={20} /></a>
